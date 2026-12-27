@@ -20,6 +20,8 @@ Sentimiento neto hacia la cadena (% a favor − % en contra), según **280 comen
 | | RTVE | **−88** | −101 a −75 | 40 |
 | | laSexta | **−98** | −103 a −93 | 40 |
 
+![Sentimiento neto por cadena](img/sentimiento_neto_cadenas.png)
+
 - **La Séptima es la única cadena valorada positivamente.**
 - **Mediaset ocupa una posición intermedia**, con las opiniones muy repartidas.
 - **Antena 3, RTVE y laSexta forman un bloque de rechazo.** Dentro de él las diferencias no son concluyentes, salvo que laSexta está prácticamente en el mínimo.
@@ -79,6 +81,8 @@ Para medirlo, se creó un **patrón oro**: 280 comentarios etiquetados a mano se
 | pysentimiento sobre el comentario completo | **74 %** |
 | pysentimiento solo sobre la frase que menciona a la cadena | 70 % |
 | Clasificación de postura *zero-shot* (mDeBERTa multilingüe) | 69 % |
+
+![Sesgo del modelo por cadena](img/sesgo_modelo_cadenas.png)
 
 Ninguno superó el 74 %. El error, además, **no era igual en todas las cadenas**: el modelo infravaloraba a La Séptima en 46 puntos (su audiencia la defiende atacando a terceros) y sobrevaloraba a Antena 3 en 40.
 
