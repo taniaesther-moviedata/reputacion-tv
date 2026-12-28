@@ -2,6 +2,8 @@
 
 Análisis reputacional de cinco cadenas de televisión españolas a partir de los comentarios de sus canales de informativos en YouTube, durante la campaña de las elecciones generales del 29 de noviembre de 2026 (del 15 de octubre al 15 de diciembre).
 
+**[Ver el dashboard interactivo](https://taniaesther-moviedata.github.io/reputacion-tv/)**
+
 **Pregunta:** ¿Cómo valora la audiencia de YouTube a cada cadena y cómo cambió esa valoración alrededor del 29N?
 
 **Cadenas analizadas:** RTVE, Antena 3, laSexta, Mediaset (contenido de actualidad de Telecinco y Cuatro) y La Séptima.
@@ -116,6 +118,9 @@ reputacion-tv/
 │   ├── 02_limpieza.ipynb             # limpieza, filtro "habla de la cadena" y sentimiento
 │   ├── 03_evolucion.ipynb            # evolución semanal alrededor del 29N
 │   └── 04_validacion.ipynb           # patrón oro, comparación de métodos e intervalos
+├── scripts/
+│   └── generar_dashboard.py          # calcula los datos agregados del dashboard
+├── docs/                             # dashboard web (GitHub Pages)
 └── README.md
 ```
 
@@ -133,6 +138,10 @@ reputacion-tv/
    pip install pandas google-api-python-client python-dotenv pysentimiento transformers scikit-learn matplotlib
    ```
 4. Ejecuta los notebooks en orden. La descarga completa de comentarios cabe en la cuota gratuita diaria (10.000 unidades).
+5. Actualiza los datos del dashboard:
+   ```
+   python scripts/generar_dashboard.py
+   ```
 
 ---
 
@@ -144,7 +153,6 @@ Python · pandas · YouTube Data API · pysentimiento · Hugging Face Transforme
 
 ## Próximos pasos
 
-- Dashboard interactivo publicado en GitHub Pages.
 - **Índice de crítica informativa:** porcentaje de comentarios de cada canal que acusan al medio de manipular o sesgar la información.
 - Tono general de la conversación (sentimiento de los 127.838 comentarios).
 
